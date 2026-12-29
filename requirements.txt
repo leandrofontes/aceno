@@ -1,0 +1,5 @@
+opencv-contrib-python>=4.10,<5
+mediapipe==0.10.31
+pyautogui>=0.9.54,<1
+numpy>=1.26
+PySide6-Essentials>=6.6

@@ -1,0 +1,5 @@
+NOME = "Aceno"
+VERSAO = "1.0.0"
+SLOGAN = "Suas mãos no comando"
+REPOSITORIO = "leandrofontes/aceno"
+APOIO = "https://ko-fi.com/leandrofontes"
